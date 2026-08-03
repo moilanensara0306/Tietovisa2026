@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tietovisa</title>
+
+
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+    <h1 id="title">
+        Ladataan...
+    </h1>
+
+
+    <p id="description"></p>
+
+
+    <h2>
+        ⏱️ <span id="timer">08:00</span>
+    </h2>
+
+
+    <h3>
+        Löydetty:
+        <span id="score">0</span>
+    </h3>
+
+
+    <div id="answers">
+
+    </div>
+
+    <div id="result" style="display:none;">
+
+        <h2 id="resultTitle"></h2>
+    
+        <p id="resultScore"></p>
+    
+        <h3>Puuttuvat vastaukset:</h3>
+    
+        <div id="missingAnswers"></div>
+    
+    
+        <button onclick="location.reload()">
+            Pelaa uudestaan
+        </button>
+    
+    
+        <button onclick="location.href='index.html'">
+            Takaisin valikkoon
+        </button>
+    
+    </div>
+
+    <div id="feedback"></div>
+
+    <input 
+        id="answerInput"
+        type="text"
+        placeholder="Kirjoita vastaus"
+    >
+
+
+    <button id="submitButton">
+        Vastaa
+    </button>
+
+
+<div class="bottom-menu">
+
+    <button 
+        class="home-button"
+        onclick="if(confirmExit()) location.href='index.html'">
+        ⬅️ Takaisin valikkoon
+    </button>
+
+</div>  
+
+</div>
+
+<script src="quizzes/answers.js"></script>
+
+<script src="quizzes/MiestenMestarit.js"></script>
+
+<script src="quizzes/MiestenEtenijakuninkaat.js"></script>
+
+<script src="quizzes/MiestenKarkilyonti.js"></script>
+
+<script src="quizzes/PesaysitPelaajat.js"></script>
+
+<script src="quizzes/MiestenSuperpesis2026.js"></script>
+
+<script src="quizzes/quizzes.js"></script>
+
+<script src="js/quiz.js"></script>
+
+
+</body>
+
+</html>
