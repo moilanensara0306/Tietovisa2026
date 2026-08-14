@@ -59,7 +59,7 @@ const Pesisseurat = {
     "Kymenlaakso" :[
         "Haminan Palloilijat",
         "Kotkan Into",
-        "Kouvola Pallonlyöjät",
+        "Kouvolan Pallonlyöjät",
         "Kuusankosken Puhti",
         "Summan Ponnistus",
         "Vehkalahti Veikot",
@@ -112,7 +112,6 @@ const Pesisseurat = {
     ],
 
     "Pohjanmaa":[
-        "Alajärven Ankkurit pesis",
         "Alajärven Ankkurit",
         "Alavuden Peli-Veikot",
         "Ilmajoen Kisailijat",
