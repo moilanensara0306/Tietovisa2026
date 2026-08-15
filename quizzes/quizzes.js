@@ -81,6 +81,26 @@ const quizzes = [
     type: "grouped-list",
     time: 1500,
     data: Pesisseurat
+},
+
+{
+    id: "MiestenHistoria",
+    title: "Miesten kaikkien aikojen tilastot",
+    category: "Pesäpallo",
+    description: "Miesten superpesiksen TOP 20 tilastot.",
+    type: "grouped-list",
+    time: 1800,
+    data: MiestenHistoria
+},
+
+{
+    id: "MiestenKapteenit",
+    title: "Miesten superpesiksen hutunkeittäjät",
+    category: "Pesäpallo",
+    description: "Miesten superpesiksen hutunkeittäjät 2015-2026.",
+    type: "grouped-list",
+    time: 1800,
+    data: MiestenKapteenit
 }
 
 
