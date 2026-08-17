@@ -99,8 +99,48 @@ const quizzes = [
     category: "Pesäpallo",
     description: "Miesten superpesiksen hutunkeittäjät 2015-2026.",
     type: "grouped-list",
-    time: 1800,
+    time: 1500,
     data: MiestenKapteenit
+},
+
+{
+    id: "IPV",
+    title: "IPV miesten superpesiksen pelaajat",
+    category: "Pesäpallo",
+    description: "IPV:n miesten superpesiksen runkosarjassa pelanneet kausittain 2017-2026.",
+    type: "grouped-list",
+    time: 1800,
+    data: IPV
+},
+
+{
+    id: "Lukkarit",
+    title: "Miesten superpesiksen lukkarit",
+    category: "Pesäpallo",
+    description: "Miesten superpesiksessä lukkarina runkosarjassa pelanneet kausittain 2015-2026. Järjestys määräytyy kärkilyöntien mukaan.",
+    type: "grouped-list",
+    time: 1800,
+    data: Lukkarit
+},
+
+{
+    id: "JymyPelaajat",
+    title: "Sotkamon Jymyn pudotuspeleissä pelanneet",
+    category: "Pesäpallo",
+    description: "Sotkamon Jymyssä pudotuspeleissä vuonna 2015-2026 pelanneet.",
+    type: "grouped-list",
+    time: 1000,
+    data: JymyPelaajat
+},
+
+{
+    id: "essiKärkilyönti",
+    title: "Yli 10 kärkilyöntiä Essi Rytteriä vastaan saaneet",
+    category: "Pesäpallo",
+    description: "Superpesiksessä yli 10 kärkilyöntiä saaneet, Essi Rytterin lukkaroidessa.",
+    type: "grouped-list",
+    time: 1000,
+    data: EssiKärkilyönti
 }
 
 
