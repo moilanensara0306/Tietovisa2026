@@ -127,7 +127,7 @@ const quizzes = [
     id: "JymyPelaajat",
     title: "Sotkamon Jymyn pudotuspeleissä pelanneet",
     category: "Pesäpallo",
-    description: "Sotkamon Jymyssä pudotuspeleissä vuonna 2015-2026 pelanneet.",
+    description: "Sotkamon Jymyssä pudotuspeleissä vuonna 2010-2026 pelanneet.",
     type: "grouped-list",
     time: 1800,
     data: JymyPelaajat
