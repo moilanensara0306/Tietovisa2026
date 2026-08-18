@@ -1,6 +1,7 @@
 const EssiKärkilyönti = {
 
     Kärkilyönti: [
+        "Emma Körkkö",
         "Johanna Pirskanen",
         "Ella Reiman",
         "Iina Lehtinen",
