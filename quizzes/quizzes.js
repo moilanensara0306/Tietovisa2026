@@ -58,7 +58,7 @@ const quizzes = [
     category: "Pesäpallo",
     description: "Arvaa pelaajat joukkueittain, tilanne 3.8.2026",
     type: "grouped-list",
-    time: 1500,
+    time: 1800,
     data: MiestenSuperpesis2026
 },
 
@@ -69,7 +69,7 @@ const quizzes = [
     category: "Pesäpallo",
     description: "Arvaa pelaajat joukkueittain, tilanne 3.8.2026",
     type: "grouped-list",
-    time: 1500,
+    time: 1800,
     data: NaistenSuperpesis2026
 },
 
@@ -79,7 +79,7 @@ const quizzes = [
     category: "Pesäpallo",
     description: "Arvaa vuonna 2026 aktiiviset pesäpalloseurat. Joku voi puuttua.",
     type: "grouped-list",
-    time: 1500,
+    time: 1800,
     data: Pesisseurat
 },
 
@@ -99,7 +99,7 @@ const quizzes = [
     category: "Pesäpallo",
     description: "Miesten superpesiksen hutunkeittäjät 2015-2026.",
     type: "grouped-list",
-    time: 1500,
+    time: 1800,
     data: MiestenKapteenit
 },
 
@@ -129,17 +129,17 @@ const quizzes = [
     category: "Pesäpallo",
     description: "Sotkamon Jymyssä pudotuspeleissä vuonna 2015-2026 pelanneet.",
     type: "grouped-list",
-    time: 1000,
+    time: 1800,
     data: JymyPelaajat
 },
 
 {
-    id: "essiKärkilyönti",
+    id: "EssiKärkilyönti",
     title: "Yli 10 kärkilyöntiä Essi Rytteriä vastaan saaneet",
     category: "Pesäpallo",
-    description: "Superpesiksessä yli 10 kärkilyöntiä saaneet, Essi Rytterin lukkaroidessa.",
+    description: "Superpesiksessä yli 10 kärkilyöntiä saaneet, Essi Rytterin lukkaroidessa. Tilastoihin tulee merkintä, kun Essillä on kärkilyöntiyritys.",
     type: "grouped-list",
-    time: 1000,
+    time: 1800,
     data: EssiKärkilyönti
 }
 
